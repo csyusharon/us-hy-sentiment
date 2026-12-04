@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:36:22.075Z",
+  "updated_at": "2026-12-04T22:51:02.231Z",
   "lookback_years": 3,
   "sections": [
     {
@@ -68,10 +68,6 @@
       "unit": "percent",
       "transform": "raw",
       "data": [
-        {
-          "date": "2023-12-04",
-          "value": 3.8
-        },
         {
           "date": "2023-12-05",
           "value": 3.8
@@ -3211,21 +3207,25 @@
         {
           "date": "2026-12-02",
           "value": 3.48
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.48
         }
       ],
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "value": 3.48
       },
       "previous": {
-        "date": "2026-12-01",
-        "value": 3.51
+        "date": "2026-12-02",
+        "value": 3.48
       },
-      "delta": -3,
+      "delta": 0,
       "delta_unit": "bp",
       "min": 2.59,
       "max": 4.61,
-      "percentile": 0.905852417302799,
+      "percentile": 0.9071246819338422,
       "n_observations": 786
     },
     {
@@ -3236,10 +3236,6 @@
       "unit": "percent",
       "transform": "raw",
       "data": [
-        {
-          "date": "2023-12-04",
-          "value": 2.34
-        },
         {
           "date": "2023-12-05",
           "value": 2.34
@@ -6379,21 +6375,25 @@
         {
           "date": "2026-12-02",
           "value": 2.04
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2.04
         }
       ],
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "value": 2.04
       },
       "previous": {
-        "date": "2026-12-01",
-        "value": 2.06
+        "date": "2026-12-02",
+        "value": 2.04
       },
-      "delta": -2,
+      "delta": 0,
       "delta_unit": "bp",
       "min": 1.5,
       "max": 3.06,
-      "percentile": 0.8486005089058524,
+      "percentile": 0.8498727735368957,
       "n_observations": 786
     },
     {
@@ -6404,10 +6404,6 @@
       "unit": "percent",
       "transform": "raw",
       "data": [
-        {
-          "date": "2023-12-04",
-          "value": 3.91
-        },
         {
           "date": "2023-12-05",
           "value": 3.92
@@ -9547,21 +9543,25 @@
         {
           "date": "2026-12-02",
           "value": 3.81
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.81
         }
       ],
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "value": 3.81
       },
       "previous": {
-        "date": "2026-12-01",
-        "value": 3.86
+        "date": "2026-12-02",
+        "value": 3.81
       },
-      "delta": -5,
+      "delta": 0,
       "delta_unit": "bp",
       "min": 2.54,
       "max": 4.86,
-      "percentile": 0.9541984732824428,
+      "percentile": 0.955470737913486,
       "n_observations": 786
     },
     {
@@ -9572,10 +9572,6 @@
       "unit": "percent",
       "transform": "raw",
       "data": [
-        {
-          "date": "2023-12-04",
-          "value": 9.73
-        },
         {
           "date": "2023-12-05",
           "value": 9.65
@@ -12715,17 +12711,21 @@
         {
           "date": "2026-12-02",
           "value": 13.46
+        },
+        {
+          "date": "2026-12-03",
+          "value": 13.5
         }
       ],
       "latest": {
+        "date": "2026-12-03",
+        "value": 13.5
+      },
+      "previous": {
         "date": "2026-12-02",
         "value": 13.46
       },
-      "previous": {
-        "date": "2026-12-01",
-        "value": 13.53
-      },
-      "delta": -7,
+      "delta": 4,
       "delta_unit": "bp",
       "min": 6.9,
       "max": 14.17,
@@ -12740,10 +12740,6 @@
       "unit": "percent",
       "transform": "raw",
       "data": [
-        {
-          "date": "2023-12-04",
-          "value": 8.17
-        },
         {
           "date": "2023-12-05",
           "value": 8.09
@@ -15883,21 +15879,25 @@
         {
           "date": "2026-12-02",
           "value": 8.4
+        },
+        {
+          "date": "2026-12-03",
+          "value": 8.42
         }
       ],
       "latest": {
+        "date": "2026-12-03",
+        "value": 8.42
+      },
+      "previous": {
         "date": "2026-12-02",
         "value": 8.4
       },
-      "previous": {
-        "date": "2026-12-01",
-        "value": 8.42
-      },
-      "delta": -2,
+      "delta": 2,
       "delta_unit": "bp",
       "min": 6.39,
       "max": 8.51,
-      "percentile": 0.9885496183206107,
+      "percentile": 0.9910941475826972,
       "n_observations": 786
     },
     {
@@ -15908,10 +15908,6 @@
       "unit": "percent",
       "transform": "raw",
       "data": [
-        {
-          "date": "2023-12-04",
-          "value": 8.39
-        },
         {
           "date": "2023-12-05",
           "value": 8.33
@@ -19051,17 +19047,21 @@
         {
           "date": "2026-12-02",
           "value": 8.57
+        },
+        {
+          "date": "2026-12-03",
+          "value": 8.58
         }
       ],
       "latest": {
+        "date": "2026-12-03",
+        "value": 8.58
+      },
+      "previous": {
         "date": "2026-12-02",
         "value": 8.57
       },
-      "previous": {
-        "date": "2026-12-01",
-        "value": 8.59
-      },
-      "delta": -2,
+      "delta": 1,
       "delta_unit": "bp",
       "min": 6.49,
       "max": 8.66,
@@ -19076,10 +19076,6 @@
       "unit": "percent",
       "transform": "raw",
       "data": [
-        {
-          "date": "2023-12-04",
-          "value": 1.1
-        },
         {
           "date": "2023-12-05",
           "value": 1.11
@@ -22215,21 +22211,25 @@
         {
           "date": "2026-12-02",
           "value": 0.94
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.93
         }
       ],
       "latest": {
-        "date": "2026-12-02",
-        "value": 0.94
+        "date": "2026-12-03",
+        "value": 0.93
       },
       "previous": {
-        "date": "2026-12-01",
-        "value": 0.95
+        "date": "2026-12-02",
+        "value": 0.94
       },
       "delta": -1,
       "delta_unit": "bp",
       "min": 0.73,
       "max": 1.21,
-      "percentile": 0.7885350318471338,
+      "percentile": 0.7681528662420383,
       "n_observations": 785
     },
     {
@@ -23612,10 +23612,6 @@
       "unit": "percent",
       "transform": "raw",
       "data": [
-        {
-          "date": "2023-12-03",
-          "value": 5.33
-        },
         {
           "date": "2023-12-04",
           "value": 5.33
@@ -27991,22 +27987,30 @@
         {
           "date": "2026-12-01",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.89
         }
       ],
       "latest": {
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "value": 3.89
       },
       "previous": {
-        "date": "2026-11-30",
+        "date": "2026-12-02",
         "value": 3.89
       },
       "delta": 0,
       "delta_unit": "bp",
       "min": 3.62,
       "max": 5.33,
-      "percentile": 0.3634703196347032,
-      "n_observations": 1095
+      "percentile": 0.36496350364963503,
+      "n_observations": 1096
     },
     {
       "id": "DGS10",
@@ -31003,22 +31007,30 @@
         {
           "date": "2026-12-01",
           "value": 5.06
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.07
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.08
         }
       ],
       "latest": {
-        "date": "2026-12-01",
-        "value": 5.06
+        "date": "2026-12-03",
+        "value": 5.08
       },
       "previous": {
-        "date": "2026-11-30",
-        "value": 4.93
+        "date": "2026-12-02",
+        "value": 5.07
       },
-      "delta": 13,
+      "delta": 1,
       "delta_unit": "bp",
       "min": 3.63,
       "max": 5.31,
-      "percentile": 0.9665327978580991,
-      "n_observations": 747
+      "percentile": 0.9679572763684913,
+      "n_observations": 749
     },
     {
       "id": "DGS2",
@@ -34015,22 +34027,30 @@
         {
           "date": "2026-12-01",
           "value": 4.84
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.86
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4.86
         }
       ],
       "latest": {
-        "date": "2026-12-01",
-        "value": 4.84
+        "date": "2026-12-03",
+        "value": 4.86
       },
       "previous": {
-        "date": "2026-11-30",
-        "value": 4.74
+        "date": "2026-12-02",
+        "value": 4.86
       },
-      "delta": 10,
+      "delta": 0,
       "delta_unit": "bp",
       "min": 3.38,
       "max": 5.04,
-      "percentile": 0.9531459170013387,
-      "n_observations": 747
+      "percentile": 0.9599465954606141,
+      "n_observations": 749
     },
     {
       "id": "T10Y2Y",
@@ -37019,22 +37039,30 @@
         {
           "date": "2026-12-02",
           "value": 0.21
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.22
         }
       ],
       "latest": {
-        "date": "2026-12-02",
-        "value": 0.21
-      },
-      "previous": {
-        "date": "2026-12-01",
+        "date": "2026-12-04",
         "value": 0.22
       },
-      "delta": -1,
+      "previous": {
+        "date": "2026-12-03",
+        "value": 0.22
+      },
+      "delta": 0,
       "delta_unit": "bp",
       "min": -0.53,
       "max": 0.74,
-      "percentile": 0.35436241610738256,
-      "n_observations": 745
+      "percentile": 0.3614457831325301,
+      "n_observations": 747
     },
     {
       "id": "T10Y3M",
@@ -40003,22 +40031,30 @@
         {
           "date": "2026-12-02",
           "value": 0.74
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.74
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.67
         }
       ],
       "latest": {
-        "date": "2026-12-02",
-        "value": 0.74
+        "date": "2026-12-04",
+        "value": 0.67
       },
       "previous": {
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "value": 0.74
       },
-      "delta": 0,
+      "delta": -7,
       "delta_unit": "bp",
       "min": -1.65,
       "max": 1.09,
-      "percentile": 0.8824324324324324,
-      "n_observations": 740
+      "percentile": 0.8261455525606469,
+      "n_observations": 742
     },
     {
       "id": "CPIAUCSL",
@@ -40491,22 +40527,26 @@
         {
           "date": "2026-10-01",
           "value": 4.1
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4
         }
       ],
       "latest": {
-        "date": "2026-10-01",
-        "value": 4.1
+        "date": "2026-11-01",
+        "value": 4
       },
       "previous": {
-        "date": "2026-09-01",
-        "value": 4.2
+        "date": "2026-10-01",
+        "value": 4.1
       },
       "delta": -10,
       "delta_unit": "bp",
       "min": 3.7,
       "max": 4.5,
-      "percentile": 0.4411764705882353,
-      "n_observations": 34
+      "percentile": 0.22857142857142856,
+      "n_observations": 35
     },
     {
       "id": "A191RL1Q225SBEA",
@@ -43683,22 +43723,26 @@
         {
           "date": "2026-12-02",
           "value": 18.38
+        },
+        {
+          "date": "2026-12-03",
+          "value": 18.46
         }
       ],
       "latest": {
+        "date": "2026-12-03",
+        "value": 18.46
+      },
+      "previous": {
         "date": "2026-12-02",
         "value": 18.38
       },
-      "previous": {
-        "date": "2026-12-01",
-        "value": 19.26
-      },
-      "delta": -0.9,
+      "delta": 0.1,
       "delta_unit": "pt",
       "min": 11.86,
       "max": 52.33,
-      "percentile": 0.7028423772609819,
-      "n_observations": 774
+      "percentile": 0.7135483870967742,
+      "n_observations": 775
     },
     {
       "id": "DCOILWTICO",
