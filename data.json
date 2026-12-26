@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:58:43.909Z",
+  "updated_at": "2026-12-26T19:47:20.618Z",
   "lookback_years": 3,
   "sections": [
     {
@@ -23613,10 +23613,6 @@
       "transform": "raw",
       "data": [
         {
-          "date": "2023-12-25",
-          "value": 5.33
-        },
-        {
           "date": "2023-12-26",
           "value": 5.33
         },
@@ -28001,8 +27997,8 @@
       "delta_unit": "bp",
       "min": 3.62,
       "max": 5.33,
-      "percentile": 0.42138939670932357,
-      "n_observations": 1094
+      "percentile": 0.4217749313815188,
+      "n_observations": 1093
     },
     {
       "id": "DGS10",
