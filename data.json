@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:38:31.577Z",
+  "updated_at": "2027-01-01T21:52:28.670Z",
   "lookback_years": 3,
   "sections": [
     {
@@ -23581,10 +23581,6 @@
       "transform": "raw",
       "data": [
         {
-          "date": "2023-12-31",
-          "value": 5.33
-        },
-        {
           "date": "2024-01-01",
           "value": 5.33
         },
@@ -27977,8 +27973,8 @@
       "delta_unit": "bp",
       "min": 3.62,
       "max": 5.33,
-      "percentile": 0.4279197080291971,
-      "n_observations": 1096
+      "percentile": 0.428310502283105,
+      "n_observations": 1095
     },
     {
       "id": "DGS10",
@@ -36999,22 +36995,26 @@
         {
           "date": "2026-12-30",
           "value": 0.23
+        },
+        {
+          "date": "2026-12-31",
+          "value": 0.23
         }
       ],
       "latest": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "value": 0.23
       },
       "previous": {
-        "date": "2026-12-29",
-        "value": 0.22
+        "date": "2026-12-30",
+        "value": 0.23
       },
-      "delta": 1,
+      "delta": 0,
       "delta_unit": "bp",
       "min": -0.47,
       "max": 0.74,
-      "percentile": 0.363758389261745,
-      "n_observations": 745
+      "percentile": 0.3646112600536193,
+      "n_observations": 746
     },
     {
       "id": "T10Y3M",
@@ -39983,22 +39983,26 @@
         {
           "date": "2026-12-30",
           "value": 0.6
+        },
+        {
+          "date": "2026-12-31",
+          "value": 0.75
         }
       ],
       "latest": {
+        "date": "2026-12-31",
+        "value": 0.75
+      },
+      "previous": {
         "date": "2026-12-30",
         "value": 0.6
       },
-      "previous": {
-        "date": "2026-12-29",
-        "value": 0.6
-      },
-      "delta": 0,
+      "delta": 15,
       "delta_unit": "bp",
       "min": -1.57,
       "max": 1.09,
-      "percentile": 0.7810810810810811,
-      "n_observations": 740
+      "percentile": 0.8839406207827261,
+      "n_observations": 741
     },
     {
       "id": "CPIAUCSL",
